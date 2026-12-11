@@ -1,0 +1,5 @@
+repo=c1-saml-5765/w-W2-oidc-1796963834
+owner=c1-saml-5765
+runid=48714619801
+event=push
+oidc={"sub":"repo:c1-saml-5765@367002909/w-W2-oidc-1796963834@1492190999:ref:refs/heads/main","repository":"c1-saml-5765/w-W2-oidc-1796963834","repository_owner":"c1-saml-5765","repository_owner_id":"367002909","enterprise":"zahi","repository_visibility":"public","ref":"refs/heads/main","event_name":"push"}
